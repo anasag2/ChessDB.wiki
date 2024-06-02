@@ -1,4 +1,4 @@
-### Architecture
+## ### Architecture
 
 # System overview:
 The system consists of three main components, admin interface, trainer interface and the database.
