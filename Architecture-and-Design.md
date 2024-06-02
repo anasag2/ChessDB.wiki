@@ -21,3 +21,13 @@ Dataflow, both admins and trainers interact with the system through the respecti
 ![IMG_DA232068D99E-1](https://github.com/anasag2/ChessDB/assets/133634411/b12ef3b7-a6aa-4af8-868e-de7600eaaee4)
 
 All actions and changes are stored in the data base ensuring all details are always up to date.
+
+Database Design
+
+
+<img width="614" alt="CHESSDBERD" src="https://github.com/anasag2/ChessDB/assets/133634411/0cb0c6cf-b51d-434e-9d96-1ed123f39106">
+
+Sequence diagram for registering a new trainer:
+
+
+![918CF40A-ABAC-4D97-BF4F-C5D3D93C061D](https://github.com/anasag2/ChessDB/assets/133634411/ee0782dc-2479-4775-96ef-6a1ec7ddbb5d)
