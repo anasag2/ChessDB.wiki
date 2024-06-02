@@ -1,12 +1,12 @@
-## Architecture
+#  Architecture
 
-# System overview:
+## System overview:
 The system consists of three main components, admin interface, trainer interface and the database.
 The admin manages groups, tournaments, courses and trainers.
 While trainers handle lectures attendance and group activities.
 The database serves as the central repository for the all the data.
 
-# Components: 
+## Components: 
 User authentication for both the admin and the trainer through the log in screen.
 
 Admin interface, enable the admin to register trainers, add schools, create courses, manage tournaments, create and modify forms, and enlist study subjects.
